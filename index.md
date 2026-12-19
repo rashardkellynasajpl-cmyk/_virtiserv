@@ -8,6 +8,12 @@ mathjax: true
 ---
 
 
+
+<img   alt="image" src="https://github.com/user-attachments/assets/0fa57c41-5b74-4089-a60a-b8ee2cf8248d" />
+[@STATEOFCALiFORNiA @SACCOUNTY @CiTYOFLOSANGELES @CiTYOFSANTAMONiCA worldview.earthdata.nasa.gov/?v=-118.86068229410161,32.967945829056504,-116.9881259484823,33.889594655416005&as=2026-12-01-T00%3A00%3A00Z&ae=2026-12-18-T00%3A00%3A00Z&l=Reference_Labels_15m,DoS_International_Boundaries(hidden),Admin_Boundaries(hidden),Coastlines_15m(hidden),S3B_OLCI_Chlorophyll_a,S3A_OLCI_Chlorophyll_a,OCI_PACE_Chlorophyll_a,Landsat_Human_Built-up_And_Settlement_Extent(disabled=3),OCI_PACE_True_Color(hidden),VIIRS_NOAA21_CorrectedReflectance_TrueColor,VIIRS_NOAA20_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor(hidden)&lg=true&al=true&ab=on&t=2026-12-18-T00%3A00%3A00Z](https://worldview.earthdata.nasa.gov/?v=-118.86068229410161,32.967945829056504,-116.9881259484823,33.889594655416005&as=2026-12-01-T00%3A00%3A00Z&ae=2026-12-18-T00%3A00%3A00Z&l=Reference_Labels_15m,DoS_International_Boundaries(hidden),Admin_Boundaries(hidden),Coastlines_15m(hidden),S3B_OLCI_Chlorophyll_a,S3A_OLCI_Chlorophyll_a,OCI_PACE_Chlorophyll_a,Landsat_Human_Built-up_And_Settlement_Extent(disabled=3),OCI_PACE_True_Color(hidden),VIIRS_NOAA21_CorrectedReflectance_TrueColor,VIIRS_NOAA20_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor(hidden)&lg=true&al=true&ab=on&t=2026-12-18-T00%3A00%3A00Z)
+<img   alt="nasa-worldview-2026 DEC 01-to-2026 DEC 18" src="https://github.com/user-attachments/assets/86ddd48a-613a-4174-a978-e69c79535519" />
+
+
 <img  alt="2026-12-18-00_00_2026-12-18-23_59_Sentinel-2_L2A_NDWI @ESA @NAsa @eosdis-nasa @cityoflosangeles" src="https://github.com/user-attachments/assets/ee323325-268b-4b5d-9f49-74d79f909384" />
 
 [@eosdis-nasa @cityoflosangeles](https://browser.dataspace.copernicus.eu/?zoom=12&lat=33.65307&lng=-118.12088&themeId=DEFAULT-THEME&visualizationUrl=U2FsdGVkX18KTI415Ls%2BoUu12W%2BRpb7mSu1RSYhlx50aAnpS1k2HFayIOhdQfmMOYnLgNkJx1Pd4%2BU%2FtRonkAIMuOMZOm9k%2F0VuNQLm6pm27Ai30luSH%2Fi05Ll%2F%2Fqde5&datasetId=S2_L2A_CDAS&fromTime=2026-12-18T00%3A00%3A00.000Z&toTime=2026-12-18T23%3A59%3A59.999Z&layerId=1_TRUE_COLOR&demSource3D=%22MAPZEN%22&cloudCoverage=30&dateMode=SINGLE&panel=layers)
