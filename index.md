@@ -8,6 +8,10 @@ mathjax: true
 ---
 
 
+[@longbeachinnovationteam @nbcnews @nasa-jpl ](https://browser.dataspace.copernicus.eu/?zoom=13&lat=33.70728&lng=-118.12629&themeId=DEFAULT-THEME&visualizationUrl=U2FsdGVkX19g6mYCav69%2BGqBMvWcgifItTtR3ZQJb2RWcw3hV0KLesdTk8KIYm9szW3n8LzF2%2FLIWQTy1t%2FW%2BB%2BOHCcO%2B0TjVljxMWEAtWjiPlh8gsJYRdL0Tuh1xHHB&datasetId=S2_L2A_CDAS&fromTime=2026-12-18T00%3A00%3A00.000Z&toTime=2026-12-18T23%3A59%3A59.999Z&layerId=1_TRUE_COLOR&demSource3D=%22MAPZEN%22&cloudCoverage=30&dateMode=SINGLE&panel=layers)
+
+<img   alt="2026-12-18-00_00_2026-12-18-23_59_Sentinel-2_L2A_True_color" src="https://github.com/user-attachments/assets/b6d18309-32db-416d-9948-884072cec774" />
+
 
 <img   alt="image" src="https://github.com/user-attachments/assets/0fa57c41-5b74-4089-a60a-b8ee2cf8248d" />
 
