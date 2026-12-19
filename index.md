@@ -8,6 +8,10 @@ mathjax: true
 ---
 
 
+[ @nasa-jpl 12/18 @eosdis-nasa @cityoflosangeles ](https://worldview.earthdata.nasa.gov/?v=-118.86068229410161,32.967945829056504,-116.9881259484823,33.889594655416005&as=2026-12-05-T00%3A00%3A00Z&ae=2026-12-19-T00%3A00%3A00Z&l=Reference_Labels_15m,DoS_International_Boundaries(hidden),Admin_Boundaries(hidden),Coastlines_15m(hidden),MODIS_Aqua_L2_Chlorophyll_A,MODIS_Terra_L2_Chlorophyll_A,SEAWIFS_ORBVIEW-2_GAC_Chlorophyll_a,MERIS_ENVISAT_Chlorophyll_a,VIIRS_SNPP_L2_Chlorophyll_A,VIIRS_NOAA20_Chlorophyll_a,VIIRS_NOAA21_Chlorophyll_a,S3B_OLCI_Chlorophyll_a,S3A_OLCI_Chlorophyll_a,OCI_PACE_Chlorophyll_a,Landsat_Human_Built-up_And_Settlement_Extent(disabled=3),OCI_PACE_True_Color(hidden),VIIRS_NOAA21_CorrectedReflectance_TrueColor,VIIRS_NOAA20_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor(hidden)&lg=true&al=true&ab=on&t=2026-12-12-T00%3A00%3A00Z)
+<img  alt="  @nasa-jpl 12/18 @eosdis-nasa @cityoflosangeles nasa-worldview-2026 DEC 05-to-2026 DEC 19" src="https://github.com/user-attachments/assets/846e6c10-a006-46ac-b549-0494670add4b" />
+
+
 [@longbeachinnovationteam @nbcnews @nasa-jpl ](https://browser.dataspace.copernicus.eu/?zoom=13&lat=33.70728&lng=-118.12629&themeId=DEFAULT-THEME&visualizationUrl=U2FsdGVkX19g6mYCav69%2BGqBMvWcgifItTtR3ZQJb2RWcw3hV0KLesdTk8KIYm9szW3n8LzF2%2FLIWQTy1t%2FW%2BB%2BOHCcO%2B0TjVljxMWEAtWjiPlh8gsJYRdL0Tuh1xHHB&datasetId=S2_L2A_CDAS&fromTime=2026-12-18T00%3A00%3A00.000Z&toTime=2026-12-18T23%3A59%3A59.999Z&layerId=1_TRUE_COLOR&demSource3D=%22MAPZEN%22&cloudCoverage=30&dateMode=SINGLE&panel=layers)
 
 <img   alt="2026-12-18-00_00_2026-12-18-23_59_Sentinel-2_L2A_True_color" src="https://github.com/user-attachments/assets/b6d18309-32db-416d-9948-884072cec774" />
