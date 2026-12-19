@@ -8,6 +8,8 @@ mathjax: true
 ---
 
 
+<img  alt="image" src="https://github.com/user-attachments/assets/5a94f80a-7aea-4500-8dd5-b43a10705475" />
+
 <img  alt="GIOVANNI-outputMJptMOKv" src="https://github.com/user-attachments/assets/ca6cb649-1975-4db0-b153-23ce41fafd50" />
 
 
