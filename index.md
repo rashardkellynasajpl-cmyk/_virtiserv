@@ -10,7 +10,9 @@ mathjax: true
 
 
 <img   alt="image" src="https://github.com/user-attachments/assets/0fa57c41-5b74-4089-a60a-b8ee2cf8248d" />
+
 [@STATEOFCALiFORNiA @SACCOUNTY @CiTYOFLOSANGELES @CiTYOFSANTAMONiCA worldview.earthdata.nasa.gov/?v=-118.86068229410161,32.967945829056504,-116.9881259484823,33.889594655416005&as=2026-12-01-T00%3A00%3A00Z&ae=2026-12-18-T00%3A00%3A00Z&l=Reference_Labels_15m,DoS_International_Boundaries(hidden),Admin_Boundaries(hidden),Coastlines_15m(hidden),S3B_OLCI_Chlorophyll_a,S3A_OLCI_Chlorophyll_a,OCI_PACE_Chlorophyll_a,Landsat_Human_Built-up_And_Settlement_Extent(disabled=3),OCI_PACE_True_Color(hidden),VIIRS_NOAA21_CorrectedReflectance_TrueColor,VIIRS_NOAA20_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor(hidden)&lg=true&al=true&ab=on&t=2026-12-18-T00%3A00%3A00Z](https://worldview.earthdata.nasa.gov/?v=-118.86068229410161,32.967945829056504,-116.9881259484823,33.889594655416005&as=2026-12-01-T00%3A00%3A00Z&ae=2026-12-18-T00%3A00%3A00Z&l=Reference_Labels_15m,DoS_International_Boundaries(hidden),Admin_Boundaries(hidden),Coastlines_15m(hidden),S3B_OLCI_Chlorophyll_a,S3A_OLCI_Chlorophyll_a,OCI_PACE_Chlorophyll_a,Landsat_Human_Built-up_And_Settlement_Extent(disabled=3),OCI_PACE_True_Color(hidden),VIIRS_NOAA21_CorrectedReflectance_TrueColor,VIIRS_NOAA20_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor(hidden)&lg=true&al=true&ab=on&t=2026-12-18-T00%3A00%3A00Z)
+
 <img   alt="nasa-worldview-2026 DEC 01-to-2026 DEC 18" src="https://github.com/user-attachments/assets/86ddd48a-613a-4174-a978-e69c79535519" />
 
 
