@@ -8,6 +8,7 @@ mathjax: true
 ---
 
 
+<img  alt="2026-12-18-00_00_2026-12-18-23_59_Sentinel-2_L2A_NDWI @ESA @NAsa @eosdis-nasa @cityoflosangeles" src="https://github.com/user-attachments/assets/ee323325-268b-4b5d-9f49-74d79f909384" />
 
 [@eosdis-nasa @cityoflosangeles](https://browser.dataspace.copernicus.eu/?zoom=12&lat=33.65307&lng=-118.12088&themeId=DEFAULT-THEME&visualizationUrl=U2FsdGVkX18KTI415Ls%2BoUu12W%2BRpb7mSu1RSYhlx50aAnpS1k2HFayIOhdQfmMOYnLgNkJx1Pd4%2BU%2FtRonkAIMuOMZOm9k%2F0VuNQLm6pm27Ai30luSH%2Fi05Ll%2F%2Fqde5&datasetId=S2_L2A_CDAS&fromTime=2026-12-18T00%3A00%3A00.000Z&toTime=2026-12-18T23%3A59%3A59.999Z&layerId=1_TRUE_COLOR&demSource3D=%22MAPZEN%22&cloudCoverage=30&dateMode=SINGLE&panel=layers)
 <img alt="image @nasa-jpl 12/18 @eosdis-nasa @cityoflosangeles" src="https://github.com/user-attachments/assets/3eafddd1-d341-4340-ab7a-a2f59e29a344" />
