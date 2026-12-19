@@ -7,6 +7,9 @@ mathjax: true
 
 ---
 
+[@blackgirlscode hi sorry I been down who ever @nasa-jpl](https://browser.dataspace.copernicus.eu/?zoom=11&lat=33.70978&lng=-118.14285&themeId=OCEAN&visualizationUrl=U2FsdGVkX18dr0Cn%2FmNLb40YuMPper3VgsTpSMqUXoa1h9x%2FWsv4dTApCL2dpndRaNn8RJkt7hshZjMVDJZUFH9dpdxG5r4uqH41lOMuvWhC7SRx0y%2FLWRf59eWCP5yr&datasetId=S2_L2A_CDAS&demSource3D=%22MAPZEN%22&cloudCoverage=30&dateMode=SINGLE&panel=highlights)
+<img  alt="62af33307ebba8637e6a561a59aaafd1bca8e961" src="https://github.com/user-attachments/assets/fd22492d-0f53-4d4f-87cf-5b6342c27d97" />
+
 <img  alt="image" src="https://github.com/user-attachments/assets/6a5d2fac-3129-47c8-8b6f-de8270f9465b" />
 
 <img  alt="image" src="https://github.com/user-attachments/assets/767bf5fb-62c0-442a-a1f7-e30d53809c4e" />
