@@ -4,6 +4,7 @@ layout: default
 
 [viking](https://pds-imaging.jpl.nasa.gov/tools/atlas/record?uri=atlas:pds3:vik:viking_lander_1:/vl_0001/i0xx/11i003.red) 
 [insight](https://pds-imaging.jpl.nasa.gov/tools/atlas/search?gather.common.spacecraft=insight_lander&gather.common.instrument=ICC&gather.common.product_type=ZPS) + [_PressKit_@nasa-jpl @nbcnews @disney ](https://www.jpl.nasa.gov/news/press_kits/insight/launch/download/mars_insight_launch_presskit.pdf)
+[CURiOSiTY .CAT @nasa-pds @nasa-jpl @nbcnews @disney @BLACKGiRLSCODE](https://planetarydata.jpl.nasa.gov/img/data/msl/MSLHAZ_0XXX/CATALOG/MSL_MISSION.CAT)
 
 ![https://d2pn8kiwq2w21t.cloudfront.net/images/18-mission-current-InSight_adj.height-700.png](https://d2pn8kiwq2w21t.cloudfront.net/images/18-mission-current-InSight_adj.height-700.png)
 

@@ -7,6 +7,69 @@ mathjax: true
 
 ---
 
+[CURiOSiTY .CAT @nasa-pds @nasa-jpl @nbcnews @disney @BLACKGiRLSCODE](https://planetarydata.jpl.nasa.gov/img/data/msl/MSLHAZ_0XXX/CATALOG/MSL_MISSION.CAT)
+<img  alt="ezgif com-resize @cbs-news-data @newshour ezgif @whitehouse @nasa-pds @nasa-jpl @nbcnews @disney @BLACKGiRLSCODE @deptofwar om-resize  " src="https://github.com/user-attachments/assets/96c9973d-de26-486b-b993-7966159b913e" />
+
+<img  alt="ezgif @whitehouse @nasa-pds @nasa-jpl @nbcnews @disney @BLACKGiRLSCODE @deptofwar om-resize (1)" src="https://github.com/user-attachments/assets/8bf64541-d7ae-431b-bb14-1655c05f6625" />
+
+
+[@blackgirlscode hi sorry I been down who ever @nasa-jpl](https://browser.dataspace.copernicus.eu/?zoom=11&lat=33.70978&lng=-118.14285&themeId=OCEAN&visualizationUrl=U2FsdGVkX18dr0Cn%2FmNLb40YuMPper3VgsTpSMqUXoa1h9x%2FWsv4dTApCL2dpndRaNn8RJkt7hshZjMVDJZUFH9dpdxG5r4uqH41lOMuvWhC7SRx0y%2FLWRf59eWCP5yr&datasetId=S2_L2A_CDAS&demSource3D=%22MAPZEN%22&cloudCoverage=30&dateMode=SINGLE&panel=highlights)
+<img  alt="62af33307ebba8637e6a561a59aaafd1bca8e961" src="https://github.com/user-attachments/assets/fd22492d-0f53-4d4f-87cf-5b6342c27d97" />
+
+<img  alt="image" src="https://github.com/user-attachments/assets/6a5d2fac-3129-47c8-8b6f-de8270f9465b" />
+
+<img  alt="image" src="https://github.com/user-attachments/assets/767bf5fb-62c0-442a-a1f7-e30d53809c4e" />
+
+[https://github.com/virtiserv-llc/virtiserv-llc.github.io/actions/runs/50538908200/job/155942477547](https://github.com/virtiserv-llc/virtiserv-llc.github.io/actions/runs/50538908200/job/155942477547)_ 
+<img  alt="7c022d890f42102c233fb870c90f4dd3b58b3020" src="https://github.com/user-attachments/assets/8a2fab9a-b2f3-4221-bd40-faf620a412f2" />
+
+<img   alt="snapshot-2026-12-15" src="https://github.com/user-attachments/assets/5f37d781-f82e-456f-a297-e1b49d289beb" />
+
+[ worldview.earthdata.nasa.gov/?v=-119.3224408853999,33.23761839162811,-117.4498845397806,34.15926721798761&as=2026-12-05-T00%3A00%3A00Z&ae=2026-12-19-T00%3A00%3A00Z&l=Reference_Labels_15m,DoS_International_Boundaries(hidden),Admin_Boundaries(hidden),Coastlines_15m(hidden),MODIS_Aqua_L2_Chlorophyll_A,MODIS_Terra_L2_Chlorophyll_A,SEAWIFS_ORBVIEW-2_GAC_Chlorophyll_a,MERIS_ENVISAT_Chlorophyll_a,VIIRS_SNPP_L2_Chlorophyll_A,VIIRS_NOAA20_Chlorophyll_a,VIIRS_NOAA21_Chlorophyll_a,S3B_OLCI_Chlorophyll_a,S3A_OLCI_Chlorophyll_a,OCI_PACE_Chlorophyll_a,Landsat_Human_Built-up_And_Settlement_Extent(disabled=3),OCI_PACE_True_Color(hidden),VIIRS_NOAA21_CorrectedReflectance_TrueColor,VIIRS_NOAA20_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor(hidden)&lg=true&al=true&ab=on&t=2026-12-11-T00%3A00%3A00Z](https://worldview.earthdata.nasa.gov/?v=-119.3224408853999,33.23761839162811,-117.4498845397806,34.15926721798761&as=2026-12-05-T00%3A00%3A00Z&ae=2026-12-19-T00%3A00%3A00Z&l=Reference_Labels_15m,DoS_International_Boundaries(hidden),Admin_Boundaries(hidden),Coastlines_15m(hidden),MODIS_Aqua_L2_Chlorophyll_A,MODIS_Terra_L2_Chlorophyll_A,SEAWIFS_ORBVIEW-2_GAC_Chlorophyll_a,MERIS_ENVISAT_Chlorophyll_a,VIIRS_SNPP_L2_Chlorophyll_A,VIIRS_NOAA20_Chlorophyll_a,VIIRS_NOAA21_Chlorophyll_a,S3B_OLCI_Chlorophyll_a,S3A_OLCI_Chlorophyll_a,OCI_PACE_Chlorophyll_a,Landsat_Human_Built-up_And_Settlement_Extent(disabled=3),OCI_PACE_True_Color(hidden),VIIRS_NOAA21_CorrectedReflectance_TrueColor,VIIRS_NOAA20_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor(hidden)&lg=true&al=true&ab=on&t=2026-12-11-T00%3A00%3A00Z)
+<img  alt="nasa-worldview-2026 DEC 05-to-2026 DEC 19 (1)" src="https://github.com/user-attachments/assets/933d26a7-4f12-4a8a-a96d-55e7929f547b" />
+
+
+<img   alt="image" src="https://github.com/user-attachments/assets/481a9342-4078-464f-8e14-f2168c6374f1" />
+
+
+[ @nasa-jpl 12/18 @eosdis-nasa @cityoflosangeles ](https://worldview.earthdata.nasa.gov/?v=-118.86068229410161,32.967945829056504,-116.9881259484823,33.889594655416005&as=2026-12-05-T00%3A00%3A00Z&ae=2026-12-19-T00%3A00%3A00Z&l=Reference_Labels_15m,DoS_International_Boundaries(hidden),Admin_Boundaries(hidden),Coastlines_15m(hidden),MODIS_Aqua_L2_Chlorophyll_A,MODIS_Terra_L2_Chlorophyll_A,SEAWIFS_ORBVIEW-2_GAC_Chlorophyll_a,MERIS_ENVISAT_Chlorophyll_a,VIIRS_SNPP_L2_Chlorophyll_A,VIIRS_NOAA20_Chlorophyll_a,VIIRS_NOAA21_Chlorophyll_a,S3B_OLCI_Chlorophyll_a,S3A_OLCI_Chlorophyll_a,OCI_PACE_Chlorophyll_a,Landsat_Human_Built-up_And_Settlement_Extent(disabled=3),OCI_PACE_True_Color(hidden),VIIRS_NOAA21_CorrectedReflectance_TrueColor,VIIRS_NOAA20_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor(hidden)&lg=true&al=true&ab=on&t=2026-12-12-T00%3A00%3A00Z)
+<img  alt="  @nasa-jpl 12/18 @eosdis-nasa @cityoflosangeles nasa-worldview-2026 DEC 05-to-2026 DEC 19" src="https://github.com/user-attachments/assets/846e6c10-a006-46ac-b549-0494670add4b" />
+
+
+[@longbeachinnovationteam @nbcnews @nasa-jpl ](https://browser.dataspace.copernicus.eu/?zoom=13&lat=33.70728&lng=-118.12629&themeId=DEFAULT-THEME&visualizationUrl=U2FsdGVkX19g6mYCav69%2BGqBMvWcgifItTtR3ZQJb2RWcw3hV0KLesdTk8KIYm9szW3n8LzF2%2FLIWQTy1t%2FW%2BB%2BOHCcO%2B0TjVljxMWEAtWjiPlh8gsJYRdL0Tuh1xHHB&datasetId=S2_L2A_CDAS&fromTime=2026-12-18T00%3A00%3A00.000Z&toTime=2026-12-18T23%3A59%3A59.999Z&layerId=1_TRUE_COLOR&demSource3D=%22MAPZEN%22&cloudCoverage=30&dateMode=SINGLE&panel=layers)
+
+<img   alt="2026-12-18-00_00_2026-12-18-23_59_Sentinel-2_L2A_True_color" src="https://github.com/user-attachments/assets/b6d18309-32db-416d-9948-884072cec774" />
+
+
+<img   alt="image" src="https://github.com/user-attachments/assets/0fa57c41-5b74-4089-a60a-b8ee2cf8248d" />
+
+[@STATEOFCALiFORNiA @SACCOUNTY @CiTYOFLOSANGELES @CiTYOFSANTAMONiCA worldview.earthdata.nasa.gov/?v=-118.86068229410161,32.967945829056504,-116.9881259484823,33.889594655416005&as=2026-12-01-T00%3A00%3A00Z&ae=2026-12-18-T00%3A00%3A00Z&l=Reference_Labels_15m,DoS_International_Boundaries(hidden),Admin_Boundaries(hidden),Coastlines_15m(hidden),S3B_OLCI_Chlorophyll_a,S3A_OLCI_Chlorophyll_a,OCI_PACE_Chlorophyll_a,Landsat_Human_Built-up_And_Settlement_Extent(disabled=3),OCI_PACE_True_Color(hidden),VIIRS_NOAA21_CorrectedReflectance_TrueColor,VIIRS_NOAA20_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor(hidden)&lg=true&al=true&ab=on&t=2026-12-18-T00%3A00%3A00Z](https://worldview.earthdata.nasa.gov/?v=-118.86068229410161,32.967945829056504,-116.9881259484823,33.889594655416005&as=2026-12-01-T00%3A00%3A00Z&ae=2026-12-18-T00%3A00%3A00Z&l=Reference_Labels_15m,DoS_International_Boundaries(hidden),Admin_Boundaries(hidden),Coastlines_15m(hidden),S3B_OLCI_Chlorophyll_a,S3A_OLCI_Chlorophyll_a,OCI_PACE_Chlorophyll_a,Landsat_Human_Built-up_And_Settlement_Extent(disabled=3),OCI_PACE_True_Color(hidden),VIIRS_NOAA21_CorrectedReflectance_TrueColor,VIIRS_NOAA20_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor(hidden)&lg=true&al=true&ab=on&t=2026-12-18-T00%3A00%3A00Z)
+
+<img   alt="nasa-worldview-2026 DEC 01-to-2026 DEC 18" src="https://github.com/user-attachments/assets/86ddd48a-613a-4174-a978-e69c79535519" />
+
+
+<img  alt="2026-12-18-00_00_2026-12-18-23_59_Sentinel-2_L2A_NDWI @ESA @NAsa @eosdis-nasa @cityoflosangeles" src="https://github.com/user-attachments/assets/ee323325-268b-4b5d-9f49-74d79f909384" />
+
+[@eosdis-nasa @cityoflosangeles](https://browser.dataspace.copernicus.eu/?zoom=12&lat=33.65307&lng=-118.12088&themeId=DEFAULT-THEME&visualizationUrl=U2FsdGVkX18KTI415Ls%2BoUu12W%2BRpb7mSu1RSYhlx50aAnpS1k2HFayIOhdQfmMOYnLgNkJx1Pd4%2BU%2FtRonkAIMuOMZOm9k%2F0VuNQLm6pm27Ai30luSH%2Fi05Ll%2F%2Fqde5&datasetId=S2_L2A_CDAS&fromTime=2026-12-18T00%3A00%3A00.000Z&toTime=2026-12-18T23%3A59%3A59.999Z&layerId=1_TRUE_COLOR&demSource3D=%22MAPZEN%22&cloudCoverage=30&dateMode=SINGLE&panel=layers)
+<img alt="image @nasa-jpl 12/18 @eosdis-nasa @cityoflosangeles" src="https://github.com/user-attachments/assets/3eafddd1-d341-4340-ab7a-a2f59e29a344" />
+
+
+<img  alt="image" src="https://github.com/user-attachments/assets/5a94f80a-7aea-4500-8dd5-b43a10705475" />
+
+<img  alt="GIOVANNI-outputMJptMOKv" src="https://github.com/user-attachments/assets/ca6cb649-1975-4db0-b153-23ce41fafd50" />
+
+
+@WHiteHOUSE @DOI-BOR @nasa-jpl hi this is a betaof a new presentation of giovanni @EOSDiS-NASA [giovanni.earthdata.nasa.gov/?type=map&bounds=-125.0000%2C25.0000%2C-67.0000%2C53.0000&startDate=2026-10-25&endDate=2026-10-31&variable=NLDAS_NOAH0125_M_2_0_TVeg](https://giovanni.earthdata.nasa.gov/?type=map&bounds=-125.0000%2C25.0000%2C-67.0000%2C53.0000&startDate=2026-10-25&endDate=2026-10-31&variable=NLDAS_NOAH0125_M_2_0_TVeg)
+<img   alt="image" src="https://github.com/user-attachments/assets/cb162979-ea94-46aa-8595-3fb5e8522c23" />
+
+
+[@CiTYOFLOSANGELES MAyor Raman @la-county-isd `TRYThiSMAP`COUNCiL! @eosdis-nasa @blackgirlscode @hulu @disney  search.earthdata.nasa.gov/search/granules?p=C2408009906-LPCLOUD&pg](https://search.earthdata.nasa.gov/search/granules?p=C2408009906-LPCLOUD&pg[0][v]=f&pg[0][gsk]=-start_date&g=G4221131205-LPCLOUD&q=emit&sb[0]=-118.4327%2C33.63192%2C-118.0998%2C33.86908&lat=33.82046125&long=-118.51147832104121&zoom=9.105209732727399)
+[@raytheonbbn](https://www.rtx.com/news/media-resources#gdpr) 
+
+<img  alt="EMIT_L1B_RAD_001_20260615T203704_2616613_011" src="https://github.com/user-attachments/assets/cfa584d8-9c06-4d09-a518-e80d889cd5ac" />
+
+<img  alt="image" src="https://github.com/user-attachments/assets/ff06cd92-1245-4ed9-b482-800d584a3a1b" />
+
 [https://hirise-pds.lpl.arizona.edu/PDS/CATALOG/MISSION.CAT @nasa-pds @cityoflosangeles re: dataangels](https://hirise-pds.lpl.arizona.edu/PDS/CATALOG/MISSION.CAT) //// @blackgirlscode @disney [@deptofwar  planetarydata.jpl.nasa.gov/img/data/juno/JNOSRU_0001/CATALOG/MISSION.CAT](https://planetarydata.jpl.nasa.gov/img/data/juno/JNOSRU_0001/CATALOG/MISSION.CAT)
 
 <img  alt="image" src="https://github.com/user-attachments/assets/f5bb934c-0f54-4391-a47b-b861afc6ebf2" />
